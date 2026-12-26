@@ -4,8 +4,8 @@ Business and Information Systems student at NJIT interested in business analysis
 
 ## Portfolio
 
-- [Live portfolio](https://itssfariha-lab.github.io/is117-portfolio/index.html#about)
-- [Résumé](https://itssfariha-lab.github.io/is117-portfolio/resume.html)
+- [Live portfolio](https://itssfariha-lab.github.io/portfolio/)
+- [Résumé](https://itssfariha-lab.github.io/portfolio/resume.html)
 - [LinkedIn](https://www.linkedin.com/in/tasnim-fariha-238b56391/)
 - [GitHub](https://github.com/itssfariha-lab)
 
